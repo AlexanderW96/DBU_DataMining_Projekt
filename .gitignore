@@ -1,0 +1,26 @@
+# === Daten & große Dateien (nicht ins Repo) ===
+data/
+*.csv
+*.xlsx
+*.xls
+
+# === Virtuelle Umgebungen ===
+venv/
+.venv/
+env/
+
+# === Jupyter & Python Cache ===
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# === Betriebssystem-Dateien ===
+.DS_Store
+
+# === Screencasts & Medien (nicht hochladen) ===
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
