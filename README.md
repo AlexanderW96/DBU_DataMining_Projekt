@@ -13,7 +13,6 @@ DBU_DataMining_Projekt/
 │   └── 01_data_cleaning.ipynb     # Jupyter Notebook mit Projektcode
 ├── requirements.txt               # benötigte Python-Bibliotheken
 ├── README.md                      # diese Datei
-└── schriftliche_arbeit.pdf         # (optional, falls erlaubt)
 ```
 
 ---
